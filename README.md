@@ -1,5 +1,4 @@
 # Ireland Explained
 
-Static site for The 4-Year Tax Back Workbook, published with GitHub Pages at https://peh3k.github.io/.
-
-The product files are not in this repository.
+The site moved to https://ireland-explained.netlify.app/ on 25 December 2026.
+This repository is kept only as a redirect.
